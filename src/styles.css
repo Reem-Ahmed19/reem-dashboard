@@ -285,3 +285,17 @@ html::-webkit-scrollbar-track { background: var(--bg); }
 }
 ::-webkit-scrollbar-thumb:hover { background: var(--pink); background-clip: padding-box; border-width: 1px; }
 ::-webkit-scrollbar-corner { background: transparent; }
+
+/* ═══ icons inside buttons and links ═══ */
+.btn { gap: 7px; }
+.btn .ico, .icon-btn .ico { flex: none; }
+.btn-ico { width: 32px; padding: 0; justify-content: center; color: var(--silver); }
+.btn-ico:hover { color: var(--white); }
+.btn-ico.danger { color: var(--danger); }
+.btn-ico.danger:hover { background: rgba(255,107,122,.12); border-color: rgba(255,107,122,.35); color: var(--danger); }
+.icon-btn, .x, .tag button, .order button, .gal-tools button, .check, .toast span { display: grid; place-items: center; }
+.link-arrow { display: inline-flex; align-items: center; gap: 5px; }
+.link-arrow .ico { transition: transform .2s; }
+.link-arrow:hover .ico { transform: translateX(3px); }
+.add-lbl { display: inline-flex; align-items: center; gap: 6px; }
+.file-chip a { display: inline-flex; align-items: center; gap: 8px; }

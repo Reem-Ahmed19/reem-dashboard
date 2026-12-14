@@ -164,7 +164,7 @@ export default function App() {
     <div className="app">
       <Sidebar unread={unread} email={session.user.email} open={menu} onClose={() => setMenu(false)} />
       <button className="menu-toggle" onClick={() => setMenu((m) => !m)} aria-label="Menu">
-        ☰
+        <Icon name="menu" size={20} />
       </button>
       <main className="main">
         <Routes>
