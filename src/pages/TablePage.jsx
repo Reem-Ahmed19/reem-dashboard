@@ -4,6 +4,7 @@ import { SECTIONS } from '../config/tables'
 import { list, insert, update, remove, mediaUrl, DEMO, PK } from '../lib/db'
 import { EditDrawer } from '../components/EditDrawer'
 import { Spinner, Empty, useToast, useConfirm } from '../components/ui'
+import Icon from '../components/Icon'
 
 const SITE = (import.meta.env.VITE_SITE_URL || 'http://localhost:5173').replace(/\/$/, '')
 
@@ -174,7 +175,7 @@ export default function TablePage() {
         </div>
         {!section.noCreate && (
           <button className="btn btn-pink" onClick={() => setEditing('new')}>
-            + New {section.singular}
+            <Icon name="plus" size={17} stroke={2.6} /> New {section.singular}
           </button>
         )}
       </header>
@@ -211,7 +212,7 @@ export default function TablePage() {
           action={
             !filtersActive && !section.noCreate ? (
               <button className="btn btn-pink" onClick={() => setEditing('new')}>
-                + Add the first {section.singular}
+                <Icon name="plus" size={17} stroke={2.6} /> Add the first {section.singular}
               </button>
             ) : null
           }
@@ -237,8 +238,8 @@ export default function TablePage() {
                   {sortKey && !filtersActive && (
                     <td className="w-order">
                       <div className="order">
-                        <button onClick={() => move(row, -1)} disabled={i === 0} aria-label="Move up">▲</button>
-                        <button onClick={() => move(row, 1)} disabled={i === shown.length - 1} aria-label="Move down">▼</button>
+                        <button onClick={() => move(row, -1)} disabled={i === 0} aria-label="Move up"><Icon name="up" size={15} stroke={2.8} /></button>
+                        <button onClick={() => move(row, 1)} disabled={i === shown.length - 1} aria-label="Move down"><Icon name="down" size={15} stroke={2.8} /></button>
                       </div>
                     </td>
                   )}
@@ -251,15 +252,15 @@ export default function TablePage() {
                     <div className="row-actions">
                       <button className="btn btn-sm" onClick={() => setEditing(row)}>Edit</button>
                       {siteLink(row) && (
-                        <a className="btn btn-sm btn-ghost" href={siteLink(row)} target="_blank" rel="noreferrer" title="Open on the website">
-                          ↗
+                        <a className="btn btn-sm btn-ghost btn-ico" href={siteLink(row)} target="_blank" rel="noreferrer" title="Open on the website">
+                          <Icon name="external" size={17} />
                         </a>
                       )}
                       {!section.noCreate && (
-                        <button className="btn btn-sm btn-ghost" onClick={() => duplicate(row)} title="Duplicate">⧉</button>
+                        <button className="btn btn-sm btn-ghost btn-ico" onClick={() => duplicate(row)} title="Duplicate"><Icon name="copy" size={17} /></button>
                       )}
                       {!section.noDelete && (
-                        <button className="btn btn-sm btn-ghost danger" onClick={() => del(row)} title="Delete">🗑</button>
+                        <button className="btn btn-sm btn-ghost btn-ico danger" onClick={() => del(row)} title="Delete"><Icon name="trash" size={17} /></button>
                       )}
                     </div>
                   </td>

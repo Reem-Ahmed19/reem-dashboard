@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { list, mediaUrl, DEMO } from '../lib/db'
 import { Spinner } from '../components/ui'
+import Icon from '../components/Icon'
 
 const SITE = (import.meta.env.VITE_SITE_URL || 'http://localhost:5173').replace(/\/$/, '')
 
@@ -38,7 +39,7 @@ export default function Overview() {
           <p className="muted">Everything on your website, in one place. Changes go live on the next page load.</p>
         </div>
         <a className="btn" href={SITE} target="_blank" rel="noreferrer">
-          Open website ↗
+          Open website <Icon name="external" size={16} />
         </a>
       </header>
 
@@ -75,8 +76,8 @@ export default function Overview() {
           <ul className="checklist">
             {checklist.map((c) => (
               <li key={c.text} className={c.ok ? 'ok' : ''}>
-                <span className="check">{c.ok ? '✓' : ''}</span>
-                {c.ok ? <span>{c.text}</span> : <Link to={c.to}>{c.text} →</Link>}
+                <span className="check">{c.ok && <Icon name="check" size={13} stroke={3} />}</span>
+                {c.ok ? <span>{c.text}</span> : <Link to={c.to} className="link-arrow">{c.text} <Icon name="arrow" size={14} /></Link>}
               </li>
             ))}
           </ul>
@@ -85,8 +86,8 @@ export default function Overview() {
         <section className="card">
           <div className="card-head">
             <h2>Latest messages</h2>
-            <Link to="/messages" className="small">
-              Inbox →
+            <Link to="/messages" className="small link-arrow">
+              Inbox <Icon name="arrow" size={14} />
             </Link>
           </div>
           {d.msgs.length === 0 && <p className="muted">No messages yet.</p>}
@@ -104,8 +105,8 @@ export default function Overview() {
       <section className="card">
         <div className="card-head">
           <h2>Projects by folder</h2>
-          <Link to="/t/projects" className="small">
-            Manage →
+          <Link to="/t/projects" className="small link-arrow">
+            Manage <Icon name="arrow" size={14} />
           </Link>
         </div>
         <div className="folders">
