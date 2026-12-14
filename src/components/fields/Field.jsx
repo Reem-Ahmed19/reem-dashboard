@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { upload, mediaUrl } from '../../lib/db'
 import { useToast } from '../ui'
+import Icon from '../Icon'
 
 export const slugify = (s) =>
   String(s || '')
@@ -68,21 +69,21 @@ function SingleUpload({ value, onChange, folder, accept, kind }) {
       {value && kind === 'image' && (
         <div className="media-prev">
           <img src={mediaUrl(value)} alt="" />
-          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove">✕</button>
+          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove"><Icon name="close" size={13} stroke={2.8} /></button>
         </div>
       )}
       {value && kind === 'video' && (
         <div className="media-prev">
           <video src={mediaUrl(value)} muted loop autoPlay playsInline />
-          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove">✕</button>
+          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove"><Icon name="close" size={13} stroke={2.8} /></button>
         </div>
       )}
       {value && kind === 'file' && (
         <div className="file-chip">
           <a href={mediaUrl(value)} target="_blank" rel="noreferrer">
-            📄 {value.split('/').pop()}
+            <Icon name="doc" size={17} /> {value.split('/').pop()}
           </a>
-          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove">✕</button>
+          <button type="button" className="x" onClick={() => onChange(null)} aria-label="Remove"><Icon name="close" size={13} stroke={2.8} /></button>
         </div>
       )}
       <Drop accept={accept} busy={busy} onFiles={handle}>
@@ -123,14 +124,14 @@ function ImagesField({ value = [], onChange, folder }) {
             <img src={mediaUrl(u)} alt="" />
             <span className="gal-n">{i + 1}</span>
             <div className="gal-tools">
-              <button type="button" onClick={() => move(i, -1)} aria-label="Move left">‹</button>
-              <button type="button" onClick={() => move(i, 1)} aria-label="Move right">›</button>
-              <button type="button" onClick={() => onChange(list.filter((_, k) => k !== i))} aria-label="Remove">✕</button>
+              <button type="button" onClick={() => move(i, -1)} aria-label="Move left"><Icon name="left" size={14} stroke={2.8} /></button>
+              <button type="button" onClick={() => move(i, 1)} aria-label="Move right"><Icon name="right" size={14} stroke={2.8} /></button>
+              <button type="button" onClick={() => onChange(list.filter((_, k) => k !== i))} aria-label="Remove"><Icon name="close" size={13} stroke={2.8} /></button>
             </div>
           </div>
         ))}
         <Drop accept="image/*" multiple busy={busy} onFiles={async (f) => onChange([...list, ...(await run(f))])}>
-          <span>+ Add images</span>
+          <span className="add-lbl"><Icon name="plus" size={16} stroke={2.6} /> Add images</span>
         </Drop>
       </div>
     </div>
@@ -150,7 +151,7 @@ function TagsField({ value = [], onChange, placeholder }) {
       {list.map((t) => (
         <span key={t} className="tag">
           {t}
-          <button type="button" onClick={() => onChange(list.filter((x) => x !== t))} aria-label={`Remove ${t}`}>✕</button>
+          <button type="button" onClick={() => onChange(list.filter((x) => x !== t))} aria-label={`Remove ${t}`}><Icon name="close" size={13} stroke={2.8} /></button>
         </span>
       ))}
       <input
@@ -179,11 +180,11 @@ function LinksField({ value = [], onChange }) {
         <div key={i} className="link-row">
           <input value={l.label || ''} onChange={(e) => set(i, 'label', e.target.value)} placeholder="Label (e.g. Behance)" />
           <input value={l.url || ''} onChange={(e) => set(i, 'url', e.target.value)} placeholder="https://…" />
-          <button type="button" className="btn btn-ghost" onClick={() => onChange(list.filter((_, j) => j !== i))} aria-label="Remove link">✕</button>
+          <button type="button" className="btn btn-ghost" onClick={() => onChange(list.filter((_, j) => j !== i))} aria-label="Remove link"><Icon name="close" size={13} stroke={2.8} /></button>
         </div>
       ))}
       <button type="button" className="btn btn-ghost" onClick={() => onChange([...list, { label: '', url: '' }])}>
-        + Add link
+        <Icon name="plus" size={16} stroke={2.6} /> Add link
       </button>
     </div>
   )
