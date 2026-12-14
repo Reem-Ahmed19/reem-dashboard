@@ -1,0 +1,847 @@
+{
+  "profile": [
+    {
+      "id": 1,
+      "name": "Reem Ahmed",
+      "role": "UI/UX Designer",
+      "tagline": "I design interfaces that feel obvious, and I build them in React.",
+      "bio": "I'm a 21-year-old UI/UX design student at Egypt University of Informatics (EUI), graduating in 2027. I work across research, interfaces, branding and front-end code. Outside class I lead marketing at GDG EUI and HR at Mersah Club, so I'm used to designing with real people, deadlines and teams.",
+      "location": "Egypt",
+      "email": "reemahmedsalman48@gmail.com",
+      "availability": "Graduating May 2027 · open to internships & freelance",
+      "portrait_url": null,
+      "resume_url": "/resume.pdf",
+      "socials": [
+        {
+          "label": "Behance",
+          "url": "https://www.behance.net/reemahmedsalman48"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/reemahmed48"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "script": null,
+      "key": "home",
+      "eyebrow": "Portfolio 2026",
+      "title": "Design you can feel.",
+      "intro": "Selected work, process and the person behind it."
+    },
+    {
+      "script": null,
+      "key": "work",
+      "eyebrow": "Work · 01",
+      "title": "All the work.",
+      "intro": "Search, filter and dig into every project."
+    },
+    {
+      "script": null,
+      "key": "folders",
+      "eyebrow": "Work · 02",
+      "title": "Open a folder.",
+      "intro": "Each folder holds one side of my work. Hover to peek inside, click to open it."
+    },
+    {
+      "script": null,
+      "key": "about",
+      "eyebrow": "About me · 01",
+      "title": "Hi, I’m Reem.",
+      "intro": "Designer by training, builder by habit."
+    },
+    {
+      "script": null,
+      "key": "skills",
+      "eyebrow": "About me · 02",
+      "title": "Skills & tools.",
+      "intro": "The craft and the software I lean on every day."
+    },
+    {
+      "script": null,
+      "key": "experience",
+      "eyebrow": "About me · 03",
+      "title": "Where I’ve been.",
+      "intro": "Roles, internships and projects that shaped how I work."
+    },
+    {
+      "script": null,
+      "key": "education",
+      "eyebrow": "About me · 04",
+      "title": "Always learning.",
+      "intro": "Degree, courses and certificates."
+    },
+    {
+      "script": null,
+      "key": "resume",
+      "eyebrow": "About me · 05",
+      "title": "The short version.",
+      "intro": "Everything on one page. Download the PDF if you prefer."
+    },
+    {
+      "script": null,
+      "key": "services",
+      "eyebrow": "How I work · 01",
+      "title": "What I do.",
+      "intro": "From the first sticky note to the final pixel, and the code behind it."
+    },
+    {
+      "script": null,
+      "key": "process",
+      "eyebrow": "How I work · 02",
+      "title": "My process.",
+      "intro": "Five steps I repeat on every project. Scroll sideways."
+    },
+    {
+      "script": null,
+      "key": "contact",
+      "eyebrow": "Contact",
+      "title": "Let’s talk.",
+      "intro": "Tell me about your project, role or idea. I reply within two days."
+    }
+  ],
+  "categories": [
+    {
+      "id": "c97033d8-fa1b-4613-a389-c31245646a92",
+      "slug": "ux-research",
+      "title": "UX",
+      "subtitle": "Research & wireframes",
+      "description": "Research, heuristic reviews, user flows and wireframes: working out what to build before it gets pretty.",
+      "accent": "#FF98A2",
+      "sort": 1
+    },
+    {
+      "id": "52a0615e-cd84-4dca-b17e-5b6dcba9a55f",
+      "slug": "ui-design",
+      "title": "UI",
+      "subtitle": "Interfaces & apps",
+      "description": "Mobile apps, TV interfaces and dashboards designed screen by screen in Figma.",
+      "accent": "#EFEFEF",
+      "sort": 2
+    },
+    {
+      "id": "01f16dfb-e049-45f7-9df8-9b8d4662d573",
+      "slug": "coding",
+      "title": "CODING",
+      "subtitle": "Designed & built",
+      "description": "Websites I designed and then coded myself: responsive, interactive and real.",
+      "accent": "#C8C8C8",
+      "sort": 3
+    },
+    {
+      "id": "e5782553-6fa1-4ef4-90ac-c2c0c0e58ded",
+      "slug": "branding",
+      "title": "BRANDING",
+      "subtitle": "Logos & identity",
+      "description": "Logos, colour systems, typography and packaging, from a single mark to a full identity.",
+      "accent": "#FF98A2",
+      "sort": 4
+    }
+  ],
+  "projects": [
+    {
+      "id": "e1b5848f-8da4-4fb0-801e-c7e505d5df34",
+      "slug": "flickr-redesign-research",
+      "title": "Flickr Redesign Research",
+      "category_slug": "ux-research",
+      "year": 2025,
+      "role": "UX research · Wireframing",
+      "tools": [
+        "Figma",
+        "FigJam"
+      ],
+      "featured": true,
+      "sort": 1,
+      "summary": "A research proposal on Flickr, from its history and a heuristic review to a fresh set of wireframes.",
+      "challenge": "Flickr led online photo sharing in the Web 2.0 era, then lost photographers to newer platforms. Its interface felt dated and its value was hard to read at first glance.",
+      "solution": "I traced Flickr’s history, ran a heuristic evaluation with Nielsen’s 10 principles, wrote a problem statement and persona, then redesigned the homepage in low- and high-fidelity wireframes with a refreshed colour palette.",
+      "outcome": "A complete research report plus a new wireframe direction that makes it clearer why a photographer should choose Flickr.",
+      "cover_url": "/projects/flickr-redesign-research/cover.webp",
+      "gallery": [
+        "/projects/flickr-redesign-research/01.webp",
+        "/projects/flickr-redesign-research/02.webp",
+        "/projects/flickr-redesign-research/03.webp",
+        "/projects/flickr-redesign-research/04.webp",
+        "/projects/flickr-redesign-research/05.webp",
+        "/projects/flickr-redesign-research/06.webp",
+        "/projects/flickr-redesign-research/07.webp",
+        "/projects/flickr-redesign-research/08.webp"
+      ],
+      "video_url": "/projects/flickr-redesign-research/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "a6e87988-6e81-4ee6-9a7e-ce19d7231628",
+      "slug": "museum-booking-ux",
+      "title": "Museum Booking Experience",
+      "category_slug": "ux-research",
+      "year": 2026,
+      "role": "UX research · Wireframing",
+      "tools": [
+        "Figma"
+      ],
+      "featured": false,
+      "sort": 2,
+      "summary": "Research and wireframes for a museum website: explore the collections, find events and book a ticket in five steps.",
+      "challenge": "Visitors need to discover the collections and buy tickets without confusion over ticket types, prices and visit times.",
+      "solution": "I mapped the site structure and wireframed the home page, collection categories (stone, ceramics, wood, metals, glass, weapons) and events. I also designed a 5-step booking flow: ticket type, date and entry time, personal details, payment, confirmation.",
+      "outcome": "A clear booking path with a progress bar, so visitors always know which step they’re on and what they’ll pay.",
+      "cover_url": "/projects/museum-booking-ux/cover.webp",
+      "gallery": [
+        "/projects/museum-booking-ux/01.webp",
+        "/projects/museum-booking-ux/02.webp",
+        "/projects/museum-booking-ux/03.webp",
+        "/projects/museum-booking-ux/04.webp",
+        "/projects/museum-booking-ux/05.webp",
+        "/projects/museum-booking-ux/06.webp",
+        "/projects/museum-booking-ux/07.webp"
+      ],
+      "video_url": "/projects/museum-booking-ux/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "4af85b7b-6c49-47a5-a800-d5ab0c4b66e1",
+      "slug": "tazkarti-wireframes",
+      "title": "Tazkarti Event App",
+      "category_slug": "ux-research",
+      "year": 2026,
+      "role": "UX · Wireframing",
+      "tools": [
+        "Figma"
+      ],
+      "featured": false,
+      "sort": 3,
+      "summary": "Mobile wireframes for Tazkarti: discover events nearby, check the details and buy a ticket.",
+      "challenge": "Finding events and buying tickets on mobile should feel quick, from the first launch to checkout.",
+      "solution": "I wireframed the full flow: onboarding, sign up with verification, an events home, map view, search with filters, event details and ticket purchase, organiser profiles, notifications and inviting friends.",
+      "outcome": "A complete low-fidelity app flow, ready for visual design and usability testing.",
+      "cover_url": "/projects/tazkarti-wireframes/cover.webp",
+      "gallery": [
+        "/projects/tazkarti-wireframes/01.webp",
+        "/projects/tazkarti-wireframes/02.webp",
+        "/projects/tazkarti-wireframes/03.webp",
+        "/projects/tazkarti-wireframes/04.webp",
+        "/projects/tazkarti-wireframes/05.webp"
+      ],
+      "video_url": "/projects/tazkarti-wireframes/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "0d3a3427-e5dc-4044-883b-dd4752fe046f",
+      "slug": "tv-os-ui",
+      "title": "EON TV OS",
+      "category_slug": "ui-design",
+      "year": 2026,
+      "role": "UI design · Prototyping",
+      "tools": [
+        "Figma"
+      ],
+      "featured": true,
+      "sort": 4,
+      "summary": "A smart-TV operating system: streaming, music, apps and games in one dark, cinematic interface.",
+      "challenge": "TV interfaces are used from the sofa with a remote, so everything has to read from far away and stay simple to navigate.",
+      "solution": "I designed the EON launch screen, an app picker, a home screen with featured series, watch-later and empty states, a music space, an app store with top charts, and a games library, all on one side navigation.",
+      "outcome": "A clickable prototype that moves through the whole OS.",
+      "cover_url": "/projects/tv-os-ui/cover.webp",
+      "gallery": [
+        "/projects/tv-os-ui/01.webp",
+        "/projects/tv-os-ui/02.webp",
+        "/projects/tv-os-ui/03.webp",
+        "/projects/tv-os-ui/04.webp",
+        "/projects/tv-os-ui/05.webp",
+        "/projects/tv-os-ui/06.webp"
+      ],
+      "video_url": "/projects/tv-os-ui/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "f9711bb8-9077-4875-b1a3-9a2895fcebef",
+      "slug": "todo-list-app",
+      "title": "To-Do List App",
+      "category_slug": "ui-design",
+      "year": 2026,
+      "role": "UI design · Prototyping",
+      "tools": [
+        "Figma"
+      ],
+      "featured": false,
+      "sort": 5,
+      "summary": "A friendly task app: plan your day, track team projects and keep notes, in navy and pink.",
+      "challenge": "To-do apps get cluttered fast. This one needed to show what matters today at a glance.",
+      "solution": "I designed onboarding, a Today board (ongoing, in process, complete, history), tasks with progress bars and team avatars, project tracking, a note editor, and profile and friends screens.",
+      "outcome": "A complete prototype covering a user’s whole day in the app.",
+      "cover_url": "/projects/todo-list-app/cover.webp",
+      "gallery": [
+        "/projects/todo-list-app/01.webp",
+        "/projects/todo-list-app/02.webp",
+        "/projects/todo-list-app/03.webp",
+        "/projects/todo-list-app/04.webp",
+        "/projects/todo-list-app/05.webp",
+        "/projects/todo-list-app/06.webp",
+        "/projects/todo-list-app/07.webp",
+        "/projects/todo-list-app/08.webp"
+      ],
+      "video_url": "/projects/todo-list-app/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "b2a9e0ac-a4e5-4fba-87c5-42f161d33f5b",
+      "slug": "survey-app-ui",
+      "title": "Teacher Survey App",
+      "category_slug": "ui-design",
+      "year": 2026,
+      "role": "UI design",
+      "tools": [
+        "Figma"
+      ],
+      "featured": false,
+      "sort": 6,
+      "summary": "A bilingual (Arabic / English) survey app that collects teachers’ feedback, with a dashboard for the results.",
+      "challenge": "Surveys get abandoned when they feel long. This one had to work in both Arabic and English, on phone and desktop.",
+      "solution": "I designed role selection, sign-up and log-in, step-by-step questions on a rating scale, a thank-you screen, and an admin dashboard and form builder for creating surveys and reading responses.",
+      "outcome": "A friendly illustrated flow for teachers plus a clear dashboard for admins.",
+      "cover_url": "/projects/survey-app-ui/cover.webp",
+      "gallery": [
+        "/projects/survey-app-ui/01.webp",
+        "/projects/survey-app-ui/02.webp",
+        "/projects/survey-app-ui/03.webp",
+        "/projects/survey-app-ui/04.webp",
+        "/projects/survey-app-ui/05.webp",
+        "/projects/survey-app-ui/06.webp"
+      ],
+      "video_url": "/projects/survey-app-ui/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "7ab8bd89-a47c-497e-b922-0edb864659fb",
+      "slug": "mclaren-egypt-website",
+      "title": "McLaren Egypt Website",
+      "category_slug": "coding",
+      "year": 2026,
+      "role": "UI design · Front-end",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": true,
+      "sort": 7,
+      "summary": "A responsive car website for McLaren in Egypt: models, a colour configurator and a sustainability roadmap.",
+      "challenge": "A luxury car brand online has to feel fast and premium while still giving real specs and prices.",
+      "solution": "I designed and coded a dark site: hero, a model catalogue with specs and prices, a model viewer with colour swatches, a sustainability roadmap, newsletter, footer and model detail pages. It adapts down to mobile.",
+      "outcome": "A working, responsive website.",
+      "cover_url": "/projects/mclaren-egypt-website/cover.webp",
+      "gallery": [
+        "/projects/mclaren-egypt-website/01.webp",
+        "/projects/mclaren-egypt-website/02.webp",
+        "/projects/mclaren-egypt-website/03.webp",
+        "/projects/mclaren-egypt-website/04.webp",
+        "/projects/mclaren-egypt-website/05.webp",
+        "/projects/mclaren-egypt-website/06.webp",
+        "/projects/mclaren-egypt-website/07.webp",
+        "/projects/mclaren-egypt-website/08.webp"
+      ],
+      "video_url": "/projects/mclaren-egypt-website/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "731df52e-bb70-49b8-a1fc-348297c59ca1",
+      "slug": "fencing-federation-website",
+      "title": "Fencing Federation Website",
+      "category_slug": "coding",
+      "year": 2026,
+      "role": "UI design · Front-end",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": false,
+      "sort": 8,
+      "summary": "A website for the Egyptian Fencing Federation: news, results, athlete rankings and the board.",
+      "challenge": "Fans and athletes need to find rankings, results and announcements quickly.",
+      "solution": "I built a red, black and white site with latest news, results and announcements, overall rankings as athlete cards with filters, the sports, board members and tournaments.",
+      "outcome": "A working website.",
+      "cover_url": "/projects/fencing-federation-website/cover.webp",
+      "gallery": [
+        "/projects/fencing-federation-website/01.webp",
+        "/projects/fencing-federation-website/02.webp",
+        "/projects/fencing-federation-website/03.webp",
+        "/projects/fencing-federation-website/04.webp",
+        "/projects/fencing-federation-website/05.webp",
+        "/projects/fencing-federation-website/06.webp",
+        "/projects/fencing-federation-website/07.webp"
+      ],
+      "video_url": "/projects/fencing-federation-website/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "90b58327-0399-4dbc-90b5-529732d4ab15",
+      "slug": "kaffa-house-website",
+      "title": "Kaffa House Coffee Shop",
+      "category_slug": "coding",
+      "year": 2026,
+      "role": "UI design · Front-end",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": false,
+      "sort": 9,
+      "summary": "An online coffee shop: browse beans, filter the shop, see the café menu and order.",
+      "challenge": "Coffee lovers want to compare beans by origin and roast, then order easily.",
+      "solution": "I designed and coded the landing page, a shop with category and price filters, product cards, the café menu, testimonials, a blog section, newsletter and contact form.",
+      "outcome": "A working e-commerce style website.",
+      "cover_url": "/projects/kaffa-house-website/cover.webp",
+      "gallery": [
+        "/projects/kaffa-house-website/01.webp",
+        "/projects/kaffa-house-website/02.webp",
+        "/projects/kaffa-house-website/03.webp",
+        "/projects/kaffa-house-website/04.webp",
+        "/projects/kaffa-house-website/05.webp",
+        "/projects/kaffa-house-website/06.webp",
+        "/projects/kaffa-house-website/07.webp",
+        "/projects/kaffa-house-website/08.webp"
+      ],
+      "video_url": "/projects/kaffa-house-website/clip.mp4",
+      "link": null
+    },
+    {
+      "id": "1c4b7557-3f82-4324-83a1-fcbea4a60576",
+      "slug": "grao-identity",
+      "title": "GRÃO Café Identity",
+      "category_slug": "branding",
+      "year": 2026,
+      "role": "Brand identity",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "featured": true,
+      "sort": 10,
+      "summary": "A full identity for a Brazilian coffee brand, from the name and logo to packaging, cups and staff uniforms.",
+      "challenge": "Give a Brazilian coffee brand a warm, honest identity that tells the bean-to-cup story.",
+      "solution": "The name means “bean” in Portuguese, and its tilde (Ã) became a wave of coffee steam. I built a nature-born palette of blush pink and sage, three typefaces, botanical line illustrations, and applications on packaging, cups, bags, menu, aprons and social media.",
+      "outcome": "A complete brand book: “From bean to moment.”",
+      "cover_url": "/projects/grao-identity/cover.webp",
+      "gallery": [
+        "/projects/grao-identity/01.webp",
+        "/projects/grao-identity/02.webp",
+        "/projects/grao-identity/03.webp",
+        "/projects/grao-identity/04.webp",
+        "/projects/grao-identity/05.webp",
+        "/projects/grao-identity/06.webp",
+        "/projects/grao-identity/07.webp",
+        "/projects/grao-identity/08.webp"
+      ],
+      "video_url": null,
+      "link": null
+    },
+    {
+      "id": "7bfe783b-83ea-41bb-aec4-029dc1cec58c",
+      "slug": "dreem-rebranding",
+      "title": "Dreem Rebranding",
+      "category_slug": "branding",
+      "year": 2026,
+      "role": "Rebranding · Brand proposal",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "featured": false,
+      "sort": 11,
+      "summary": "A rebranding proposal for Dreem, an Egyptian dessert-mix maker since 1991.",
+      "challenge": "Dreem sells in retail, catering and export markets, but its packaging and type weren’t consistent enough to stand out on crowded shelves.",
+      "solution": "I proposed a staggered, playful wordmark in an organic badge, a crimson, charcoal and cream colour system, Bahnschrift as the type family, and a 7-week rollout: identity, packaging overhaul, then marketing and export collateral, shown in mockups.",
+      "outcome": "A unified visual system ready to scale across retail and export.",
+      "cover_url": "/projects/dreem-rebranding/cover.webp",
+      "gallery": [
+        "/projects/dreem-rebranding/01.webp",
+        "/projects/dreem-rebranding/02.webp",
+        "/projects/dreem-rebranding/03.webp",
+        "/projects/dreem-rebranding/04.webp",
+        "/projects/dreem-rebranding/05.webp",
+        "/projects/dreem-rebranding/06.webp",
+        "/projects/dreem-rebranding/07.webp",
+        "/projects/dreem-rebranding/08.webp"
+      ],
+      "video_url": null,
+      "link": null
+    },
+    {
+      "id": "f5b2a611-8b9f-416d-ac5d-1f45d73a0c1d",
+      "slug": "cubism-logo-series",
+      "title": "Cubism Logo Series",
+      "category_slug": "branding",
+      "year": 2026,
+      "role": "Logo design",
+      "tools": [
+        "Illustrator"
+      ],
+      "featured": false,
+      "sort": 12,
+      "summary": "Three logos inspired by the Cubism art movement: a pictorial mark, an Egyptian-themed mark and a wordmark for an art gallery.",
+      "challenge": "Turn an art movement known for fragmentation and multiple viewpoints into marks that still read as logos.",
+      "solution": "I studied Cubism’s geometry and colour, then designed three directions: a fragmented pictorial mark, a version merging Cubism with ancient Egyptian motifs, and a bold patchwork wordmark for a “Cubism Art Gallery”. Each comes with versions, palettes and type.",
+      "outcome": "Three distinct logo systems from one idea.",
+      "cover_url": "/projects/cubism-logo-series/cover.webp",
+      "gallery": [
+        "/projects/cubism-logo-series/01.webp",
+        "/projects/cubism-logo-series/02.webp",
+        "/projects/cubism-logo-series/03.webp",
+        "/projects/cubism-logo-series/04.webp",
+        "/projects/cubism-logo-series/05.webp",
+        "/projects/cubism-logo-series/06.webp",
+        "/projects/cubism-logo-series/07.webp",
+        "/projects/cubism-logo-series/08.webp",
+        "/projects/cubism-logo-series/09.webp"
+      ],
+      "video_url": null,
+      "link": null
+    }
+  ],
+  "services": [
+    {
+      "id": "98f55e90-cfd3-4416-b74d-1847eab5ff42",
+      "title": "UX Research",
+      "description": "Interviews, surveys and usability tests that turn guesses into decisions.",
+      "items": [
+        "User interviews",
+        "Personas & journeys",
+        "Usability testing"
+      ],
+      "sort": 1
+    },
+    {
+      "id": "1bbdc825-328d-4b1d-8827-339ba7b5aa28",
+      "title": "UI Design",
+      "description": "Clean, accessible interfaces with a clear visual voice.",
+      "items": [
+        "Wireframes",
+        "High-fidelity UI",
+        "Design systems"
+      ],
+      "sort": 2
+    },
+    {
+      "id": "8318b15b-91e0-4aa9-96d6-af63c693be02",
+      "title": "Prototyping",
+      "description": "Clickable, animated prototypes to test ideas before they’re built.",
+      "items": [
+        "Figma prototypes",
+        "Micro-interactions",
+        "Motion specs"
+      ],
+      "sort": 3
+    },
+    {
+      "id": "15f4dee3-70c7-4768-834e-0e1d5d15cdb1",
+      "title": "Front-end",
+      "description": "I build what I design: responsive React sites and web apps.",
+      "items": [
+        "React",
+        "Responsive CSS",
+        "Supabase"
+      ],
+      "sort": 4
+    },
+    {
+      "id": "67496fdb-f164-488a-833b-b43fc6155cfb",
+      "title": "Branding",
+      "description": "Identity systems that hold up from favicon to billboard.",
+      "items": [
+        "Logos",
+        "Patterns",
+        "Guidelines"
+      ],
+      "sort": 5
+    }
+  ],
+  "skills": [
+    {
+      "id": "c92f7415-9bd1-4504-8de4-6631b29b115a",
+      "name": "Figma",
+      "group_name": "Design",
+      "level": null,
+      "sort": 1
+    },
+    {
+      "id": "d03fd28e-a4b9-4c2e-918d-1773ddf5c45d",
+      "name": "Adobe Photoshop",
+      "group_name": "Design",
+      "level": null,
+      "sort": 2
+    },
+    {
+      "id": "c864ecc0-7a83-487c-93ba-3cb92e075684",
+      "name": "Adobe Illustrator",
+      "group_name": "Design",
+      "level": null,
+      "sort": 3
+    },
+    {
+      "id": "9fbe619b-36ed-4cc3-8147-ab4ffc3ae8e1",
+      "name": "Logo design",
+      "group_name": "Design",
+      "level": null,
+      "sort": 4
+    },
+    {
+      "id": "c4f13d35-c4a5-43e1-931e-ee5329f35439",
+      "name": "Canva",
+      "group_name": "Design",
+      "level": null,
+      "sort": 5
+    },
+    {
+      "id": "c98ec71c-15da-40ca-b03f-85e7756681c4",
+      "name": "User experience (UX)",
+      "group_name": "UX & UI",
+      "level": null,
+      "sort": 6
+    },
+    {
+      "id": "eadf023b-7dfe-41fb-a479-cdb33913000b",
+      "name": "User interface design",
+      "group_name": "UX & UI",
+      "level": null,
+      "sort": 7
+    },
+    {
+      "id": "8a970d70-8f05-4cfe-ab16-352757ab2ba5",
+      "name": "Web design",
+      "group_name": "UX & UI",
+      "level": null,
+      "sort": 8
+    },
+    {
+      "id": "74e06082-f281-4b33-9a10-5a53f5139006",
+      "name": "User research",
+      "group_name": "UX & UI",
+      "level": null,
+      "sort": 9
+    },
+    {
+      "id": "c4aa8aaf-c0ca-4bfa-a324-bca6838beb40",
+      "name": "HTML & CSS",
+      "group_name": "Front-end",
+      "level": null,
+      "sort": 10
+    },
+    {
+      "id": "c74a67d3-1ff0-43c5-ad95-cfe9364cf5f9",
+      "name": "JavaScript",
+      "group_name": "Front-end",
+      "level": null,
+      "sort": 11
+    },
+    {
+      "id": "7f622219-745f-43d9-82f0-7d7e308852d2",
+      "name": "React",
+      "group_name": "Front-end",
+      "level": null,
+      "sort": 12
+    },
+    {
+      "id": "b0d9aa19-c062-49c1-b5cf-c0c0970a4a8a",
+      "name": "Microsoft PowerPoint & Word",
+      "group_name": "Tools & languages",
+      "level": "Very good",
+      "sort": 13
+    },
+    {
+      "id": "7e62a925-ecf2-4c4e-be4b-7dc29b356f99",
+      "name": "Microsoft Excel",
+      "group_name": "Tools & languages",
+      "level": "Good",
+      "sort": 14
+    },
+    {
+      "id": "acf4efee-970f-470b-b592-8accba6a19d0",
+      "name": "AI tools",
+      "group_name": "Tools & languages",
+      "level": null,
+      "sort": 15
+    },
+    {
+      "id": "9ccf3b49-f8f8-44fa-9d42-2e3d554c105b",
+      "name": "Arabic",
+      "group_name": "Tools & languages",
+      "level": "Native",
+      "sort": 16
+    },
+    {
+      "id": "5c5b60d3-5c0c-4b4b-813d-5f0baf29378e",
+      "name": "English",
+      "group_name": "Tools & languages",
+      "level": "B1+",
+      "sort": 17
+    }
+  ],
+  "experience": [
+    {
+      "id": "97b3e02d-3f16-4cdb-9489-299a9f3abbe8",
+      "role": "Head of Marketing",
+      "company": "Google Developer Group (GDG) · EUI",
+      "start_date": "Sep 2025",
+      "end_date": "Now",
+      "description": "I lead the marketing department: branding, campaigns and outreach for technical events and workshops. I design posts and promo visuals in GDG branding, and build partnerships that grow the community.",
+      "sort": 1
+    },
+    {
+      "id": "0c896f39-ac93-4547-8a4e-bff71fb80a0e",
+      "role": "Head of Human Resources",
+      "company": "Mersah Club · EUI",
+      "start_date": "Dec 2025",
+      "end_date": "Now",
+      "description": "I run recruitment, onboarding and member engagement: screening and interviewing candidates, organising team-building activities, and resolving internal issues professionally.",
+      "sort": 2
+    },
+    {
+      "id": "811835d4-4e9e-4c64-8306-78912cb828c8",
+      "role": "Designer, Media Department",
+      "company": "Knowledge Seekers Club · EUI",
+      "start_date": "Sep 2024",
+      "end_date": "Now",
+      "description": "I design social media posts, event banners and promotional material in Photoshop, Illustrator and Canva to boost event reach and engagement.",
+      "sort": 3
+    }
+  ],
+  "education": [
+    {
+      "id": "c3c794cb-77cd-4d53-9770-3cb5ceab8d29",
+      "kind": "education",
+      "title": "B.Sc. Digital Arts & Design: UI/UX",
+      "place": "Egypt University of Informatics (EUI)",
+      "year": "2023 to May 2027 (expected)",
+      "description": "Faculty of Digital Arts & Design, UI/UX Design department. Grade: Very Good.",
+      "image_url": null,
+      "sort": 1
+    },
+    {
+      "id": "b84d08e1-3564-4c36-b0ee-53dfb80d9024",
+      "kind": "certificate",
+      "title": "UX Design Introduction Job Simulation",
+      "place": "Lloyds Banking Group · Forage",
+      "year": "Apr 2026",
+      "description": "Competitive analysis, customer research, user research and survey design.",
+      "image_url": "/certificates/lloyds-ux-job-simulation.webp",
+      "sort": 2
+    },
+    {
+      "id": "e995928b-2966-4663-b8d0-ebd27c4549c3",
+      "kind": "certificate",
+      "title": "Digital Marketing",
+      "place": "HubSpot Academy",
+      "year": "Jan 2026",
+      "description": "Inbound marketing: SEO-friendly content, social media strategy, video, advertising and measuring results.",
+      "image_url": "/certificates/hubspot-digital-marketing.webp",
+      "sort": 3
+    },
+    {
+      "id": "b9567f6a-7c7b-4bcf-8e42-be7db14a8d9d",
+      "kind": "certificate",
+      "title": "Learn HTML & CSS",
+      "place": "Information Technology Institute (ITI) · Mahara-Tech",
+      "year": "Nov 2025",
+      "description": "Front-end fundamentals course (7h 42m).",
+      "image_url": "/certificates/iti-html-css.webp",
+      "sort": 4
+    },
+    {
+      "id": "330598f0-8dc0-4ccb-80de-c7b1de1b1b91",
+      "kind": "certificate",
+      "title": "SprintUp: UI/UX Design",
+      "place": "Sprints",
+      "year": "Aug 2025",
+      "description": "UI/UX design programme.",
+      "image_url": "/certificates/sprints-ui-ux.webp",
+      "sort": 5
+    },
+    {
+      "id": "40e0be7b-06eb-42ea-9c47-d6458f133e6e",
+      "kind": "certificate",
+      "title": "Assistive Technologies Summer Programme: Mixed Reality Track",
+      "place": "National Academy for IT for Persons with Disabilities (NAID) · MCIT",
+      "year": "Jun to Aug 2026",
+      "description": "64-hour summer programme on assistive technologies, mixed reality track.",
+      "image_url": "/certificates/naid-mixed-reality.webp",
+      "sort": 6
+    },
+    {
+      "id": "0ef1619a-0c9b-48be-99dc-38caa554e3dd",
+      "kind": "award",
+      "title": "Digitopia 2025: Games & Digital Arts",
+      "place": "Ministry of Communications & IT (MCIT)",
+      "year": "2025",
+      "description": "Took part in the national competition and completed its second phase.",
+      "image_url": "/certificates/digitopia-2025.webp",
+      "sort": 7
+    },
+    {
+      "id": "64c2d509-8b92-47c7-8a64-3d2f5d177301",
+      "kind": "award",
+      "title": "Certificate of Appreciation: “Ctrl+Z Heritage” exhibition",
+      "place": "Faculty of Digital Arts & Design, EUI",
+      "year": "2025",
+      "description": "For outstanding participation in the faculty exhibition.",
+      "image_url": "/certificates/ctrl-z-heritage.webp",
+      "sort": 8
+    }
+  ],
+  "process_steps": [
+    {
+      "id": "58978ad0-4cab-4023-a0ed-abafcd5a6efa",
+      "step": 1,
+      "title": "Listen",
+      "description": "Understand the people, the goal and the constraints before drawing anything."
+    },
+    {
+      "id": "6d2b9a66-ccac-407f-bd57-c5d0dab07cae",
+      "step": 2,
+      "title": "Map",
+      "description": "Flows, journeys and information architecture: the skeleton of the product."
+    },
+    {
+      "id": "201029e2-cb18-4723-9b31-da690904ede0",
+      "step": 3,
+      "title": "Sketch",
+      "description": "Fast, ugly, many. Wireframes until the structure feels obvious."
+    },
+    {
+      "id": "d7356934-73f2-4b65-ad4a-d475b826df97",
+      "step": 4,
+      "title": "Polish",
+      "description": "Type, colour, motion and the details that make it feel finished."
+    },
+    {
+      "id": "6fb63922-ca34-4313-999b-a425f95ee1d1",
+      "step": 5,
+      "title": "Build & test",
+      "description": "Prototype or code it, put it in front of people, and improve."
+    }
+  ],
+  "contact_messages": [
+    {
+      "id": "7ab60b41-8eaa-4175-ad09-6c313029eb1a",
+      "name": "Sara (demo message)",
+      "email": "sara@example.com",
+      "subject": "Internship",
+      "message": "Hi Reem! Loved the desk hero. We have a UI/UX internship opening this summer. Would you like to chat?",
+      "created_at": "2026-12-12T10:37:52.315Z",
+      "is_read": false
+    },
+    {
+      "id": "94dfea10-b3da-42dd-bc94-6dbb41b0310b",
+      "name": "Omar (demo message)",
+      "email": "omar@example.com",
+      "subject": "Freelance project",
+      "message": "Can you design a logo and a small landing page for my coffee brand?",
+      "created_at": "2026-12-10T11:37:52.315Z",
+      "is_read": true
+    }
+  ]
+}
