@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useState } from 'react'
+import Icon from './Icon'
 
 /* ── toasts ──────────────────────────────────────────────── */
 const ToastCtx = createContext(() => {})
@@ -17,7 +18,7 @@ export function ToastProvider({ children }) {
       <div className="toasts" role="status" aria-live="polite">
         {items.map((t) => (
           <div key={t.id} className={`toast is-${t.type}`}>
-            <span>{t.type === 'ok' ? '✓' : '!'}</span>
+            <span><Icon name={t.type === 'ok' ? 'check' : 'alert'} size={13} stroke={3} /></span>
             {t.msg}
           </div>
         ))}

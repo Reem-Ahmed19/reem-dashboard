@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Field, slugify } from './fields/Field'
+import Icon from './Icon'
 
 /**
  * Slide-in form for creating / editing one row.
@@ -69,7 +70,7 @@ export function EditDrawer({ section, row, ctx, onSave, onClose, saving }) {
             <h2>{title || (isNew ? 'Untitled' : '')}</h2>
           </div>
           <button type="button" className="icon-btn" onClick={tryClose} aria-label="Close">
-            ✕
+            <Icon name="close" size={18} />
           </button>
         </header>
         <div className="drawer-body">

@@ -1,4 +1,4 @@
-// Bold, rounded line icons for the sidebar (24 × 24, thick stroke, round ends).
+// Bold, rounded line icons used across the dashboard (24 × 24, thick stroke, round ends).
 const PATHS = {
   home: (
     <path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-5a3 3 0 0 0-6 0v5H5.5A1.5 1.5 0 0 1 4 19z" />
@@ -64,9 +64,43 @@ const PATHS = {
       <path d="M4.5 20c.8-3.6 3.8-5.5 7.5-5.5s6.7 1.9 7.5 5.5" />
     </>
   ),
+  external: (
+    <>
+      <path d="M13.5 4.5h6v6M19.5 4.5 11 13" />
+      <path d="M17.5 14v3.5a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2H10" />
+    </>
+  ),
+  copy: (
+    <>
+      <rect x="8.5" y="8.5" width="12" height="12" rx="3" />
+      <path d="M15.5 8.5V6.5a3 3 0 0 0-3-3h-6a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h2" />
+    </>
+  ),
+  trash: (
+    <>
+      <path d="M4 6.5h16M9.5 6.5V5a1.5 1.5 0 0 1 1.5-1.5h2A1.5 1.5 0 0 1 14.5 5v1.5" />
+      <path d="M6 6.5l.9 12.1a2 2 0 0 0 2 1.9h6.2a2 2 0 0 0 2-1.9L18 6.5M10 11v5M14 11v5" />
+    </>
+  ),
+  up: <path d="m6.5 14.5 5.5-5.5 5.5 5.5" />,
+  down: <path d="m6.5 9.5 5.5 5.5 5.5-5.5" />,
+  left: <path d="m14.5 6.5-5.5 5.5 5.5 5.5" />,
+  right: <path d="m9.5 6.5 5.5 5.5-5.5 5.5" />,
+  arrow: <path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5" />,
+  close: <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />,
+  plus: <path d="M12 5.5v13M5.5 12h13" />,
+  check: <path d="m5.5 12.5 4 4 9-9" />,
+  alert: <path d="M12 6.5v7M12 17.5h.01" />,
+  menu: <path d="M4.5 7h15M4.5 12h15M4.5 17h15" />,
+  doc: (
+    <>
+      <path d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z" />
+      <path d="M14 3.5V8h4.5" />
+    </>
+  ),
 }
 
-export default function Icon({ name, size = 20 }) {
+export default function Icon({ name, size = 20, stroke = 2.4 }) {
   return (
     <svg
       className="ico"
@@ -75,7 +109,7 @@ export default function Icon({ name, size = 20 }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="2.4"
+      strokeWidth={stroke}
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
