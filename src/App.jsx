@@ -3,6 +3,7 @@ import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { SECTIONS } from './config/tables'
 import { DEMO, getSession, onAuth, signIn, signOut, checkAdmin, resetDemo, list } from './lib/db'
 import { Logo, Spinner, useConfirm } from './components/ui'
+import Icon from './components/Icon'
 import Overview from './pages/Overview'
 import Profile from './pages/Profile'
 import Messages from './pages/Messages'
@@ -81,22 +82,22 @@ function Sidebar({ unread, email, open, onClose }) {
       </div>
       <nav onClick={onClose}>
         <NavLink to="/" end className="nav">
-          <i>⌂</i> Overview
+          <Icon name="home" /> Overview
         </NavLink>
         <NavLink to="/messages" className="nav">
-          <i>✉</i> Messages {unread > 0 && <span className="badge">{unread}</span>}
+          <Icon name="mail" /> Messages {unread > 0 && <span className="badge">{unread}</span>}
         </NavLink>
         {GROUPS.map((g) => (
           <div key={g} className="nav-group">
             <p>{g}</p>
             {g === 'Website' && (
               <NavLink to="/profile" className="nav">
-                <i>☺</i> Profile
+                <Icon name="user" /> Profile
               </NavLink>
             )}
             {SECTIONS.filter((s) => s.group === g).map((s) => (
               <NavLink key={s.key} to={`/t/${s.key}`} className="nav">
-                <i>{s.icon}</i> {s.label}
+                <Icon name={s.icon} /> {s.label}
               </NavLink>
             ))}
           </div>

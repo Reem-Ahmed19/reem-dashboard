@@ -62,11 +62,12 @@ code { background: var(--panel-2); padding: 1px 6px; border-radius: 6px; font-si
 .side-brand b { display: block; font-weight: 600; }
 .side-brand span { font-size: 12px; color: var(--pink); }
 .side nav { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; padding-top: 6px; }
-.nav { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 10px; color: var(--silver); font-weight: 500; }
-.nav i { font-style: normal; width: 18px; text-align: center; color: var(--grey); }
+.nav { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 10px; color: var(--silver); font-weight: 500; }
+.nav .ico { flex: none; color: var(--grey); transition: color .2s, transform .2s; }
+.nav:hover .ico { color: var(--white); transform: translateY(-1px); }
 .nav:hover { background: var(--panel-2); color: var(--white); text-decoration: none; }
 .nav.active { background: var(--pink); color: var(--pink-ink); }
-.nav.active i { color: var(--pink-ink); }
+.nav.active .ico { color: var(--pink-ink); }
 .nav .badge { margin-left: auto; background: var(--pink); color: var(--pink-ink); border-radius: 99px; font-size: 11px; font-weight: 600; padding: 1px 8px; }
 .nav.active .badge { background: var(--pink-ink); color: var(--pink); }
 .nav-group p { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); padding: 16px 10px 6px; }
