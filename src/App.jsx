@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { SECTIONS } from './config/tables'
 import { DEMO, getSession, onAuth, signIn, signOut, checkAdmin, resetDemo, list } from './lib/db'
 import { Logo, Spinner, useConfirm } from './components/ui'
@@ -154,6 +154,12 @@ export default function App() {
       .catch(() => {})
   }, [admin, pathname])
   useEffect(() => setMenu(false), [pathname])
+  // browser-tab title for each page
+  useEffect(() => {
+    const sec = SECTIONS.find((s) => pathname === `/t/${s.key}`)
+    const name = pathname === '/' ? 'Overview' : pathname === '/messages' ? 'Messages' : pathname === '/profile' ? 'Profile' : sec ? sec.label : 'Not found'
+    document.title = `${name} · Dashboard · Reem Ahmed`
+  }, [pathname])
 
   if (session === undefined) return <Spinner label="Starting" />
   if (!session) return <Login />
@@ -172,6 +178,18 @@ export default function App() {
           <Route path="/profile" element={<Profile />} />
           <Route path="/messages" element={<Messages onCount={setUnread} />} />
           <Route path="/t/:section" element={<TablePage />} />
+          <Route
+            path="*"
+            element={
+              <div className="empty-page">
+                <h1>Page not found</h1>
+                <p className="muted">This dashboard page doesn’t exist.</p>
+                <Link to="/" className="btn">
+                  <Icon name="home" size={17} /> Back to overview
+                </Link>
+              </div>
+            }
+          />
         </Routes>
       </main>
     </div>
