@@ -8,6 +8,13 @@ import Icon from '../components/Icon'
 
 const SITE = (import.meta.env.VITE_SITE_URL || 'http://localhost:5173').replace(/\/$/, '')
 
+// the first text column (usually the title) gets the most room; other text columns stay narrower
+function colClass(col, i, cols) {
+  if (col.type) return `col-${col.type}`
+  const main = cols.findIndex((c) => !c.type)
+  return i === main ? 'col-text col-main' : 'col-text col-side'
+}
+
 function Cell({ col, row, cats }) {
   const v = row[col.key]
   switch (col.type) {
@@ -165,6 +172,10 @@ export default function TablePage() {
 
   const filtersActive = q || Object.values(filter).some(Boolean)
 
+  // fixed width for the buttons column so the table never needs to scroll sideways
+  const actionCount = 1 + (section && (section.table === 'projects' || section.table === 'categories') ? 1 : 0) + (section?.noCreate ? 0 : 1) + (section?.noDelete ? 0 : 1)
+  const actionsWidth = 28 + 58 + (actionCount - 1) * 42
+
   return (
     <div className="page">
       <header className="page-head">
@@ -226,10 +237,10 @@ export default function TablePage() {
             <thead>
               <tr>
                 {sortKey && !filtersActive && <th className="w-order">Order</th>}
-                {section.columns.map((c) => (
-                  <th key={c.key}>{c.label || ''}</th>
+                {section.columns.map((c, ci) => (
+                  <th key={c.key} className={colClass(c, ci, section.columns)}>{c.label || ''}</th>
                 ))}
-                <th className="w-actions" />
+                <th className="w-actions" style={{ width: actionsWidth }} />
               </tr>
             </thead>
             <tbody>
@@ -243,12 +254,12 @@ export default function TablePage() {
                       </div>
                     </td>
                   )}
-                  {section.columns.map((c) => (
-                    <td key={c.key} onClick={() => setEditing(row)} className="clickable">
+                  {section.columns.map((c, ci) => (
+                    <td key={c.key} onClick={() => setEditing(row)} className={`clickable ${colClass(c, ci, section.columns)}`} data-label={c.label || undefined}>
                       <Cell col={c} row={row} cats={cats} />
                     </td>
                   ))}
-                  <td className="w-actions">
+                  <td className="w-actions" style={{ width: actionsWidth }}>
                     <div className="row-actions">
                       <button className="btn btn-sm" onClick={() => setEditing(row)}>Edit</button>
                       {siteLink(row) && (
