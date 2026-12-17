@@ -223,6 +223,5 @@ export const PROFILE_FIELDS = [
   { key: 'tagline', label: 'Tagline', type: 'textarea', rows: 2, col: 2 },
   { key: 'bio', label: 'Bio', type: 'textarea', rows: 5, col: 2 },
   { key: 'portrait_url', label: 'Portrait photo', type: 'image', folder: 'about' },
-  { key: 'resume_url', label: 'CV (PDF)', type: 'file', folder: 'cv', accept: 'application/pdf' },
   { key: 'socials', label: 'Links', type: 'links', col: 2 },
 ]

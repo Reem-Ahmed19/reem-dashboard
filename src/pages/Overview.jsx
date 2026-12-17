@@ -23,7 +23,6 @@ export default function Overview() {
   const missing = d.projects.filter((p) => !p.cover_url || !p.summary || !p.challenge)
   const checklist = [
     { ok: !!d.profile?.portrait_url, text: 'Add your portrait photo', to: '/profile' },
-    { ok: !!d.profile?.resume_url, text: 'Upload your CV', to: '/profile' },
     { ok: missing.length === 0, text: missing.length ? `Complete ${missing.length} project${missing.length === 1 ? '' : 's'} (cover, summary, challenge)` : 'Every project has a cover, summary and challenge', to: '/t/projects' },
     { ok: d.projects.some((p) => p.featured), text: 'Feature at least one project on the home page', to: '/t/projects' },
     { ok: !!d.profile?.socials?.length, text: 'Add your social links', to: '/profile' },

@@ -10,7 +10,6 @@
       "email": "reemahmedsalman48@gmail.com",
       "availability": "Graduating May 2027 · open to internships & freelance",
       "portrait_url": null,
-      "resume_url": "/resume.pdf",
       "socials": [
         {
           "label": "Behance",
@@ -78,7 +77,7 @@
       "key": "resume",
       "eyebrow": "About me · 05",
       "title": "The short version.",
-      "intro": "Everything on one page. Download the PDF if you prefer."
+      "intro": "Everything on one page, ready to print."
     },
     {
       "script": null,
